@@ -1,0 +1,127 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+
+}
+.navbar {
+  background-color: rgb(60, 255, 0);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  height: 120px;
+  padding: 5px;
+}
+
+.nombre {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000000;
+  margin: 100px ;
+  padding-left: 50px;
+  
+
+}
+
+
+.busqueda-1 {
+  display: flex;
+  gap: 5px;
+  width: 40%;
+}
+
+.busqueda-1 input {
+  flex: 1;
+  padding: 20px;;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin-left: -80px;
+  margin-right: 100px;
+  
+}
+
+.busqueda-1{
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.busqueda-1{
+    margin-left: -90px;
+}
+.lupa{
+    margin-left: -50px;
+    width: 50px;
+}
+
+.iconos {
+  display: flex;
+  gap: 40px;
+  font-size: 1.5rem;
+  color: #333;
+}
+.banner {
+  width: 940px;
+  height: 600px;
+  overflow: hidden;
+  position: relative;
+  margin: auto;
+  margin-top: 100px;
+  margin-left: 50px;
+}
+
+
+.slider {
+  display: flex;
+  width: 300%; /* 3 imágenes */
+  height: 100%;
+  animation: cambio 20s infinite; /* Más lento */
+}
+
+
+.slider img {
+  width: 940px;
+  height: 600px;
+  object-fit: cover; /* Mantiene proporción, rellena */
+}
+
+/* Animación */
+@keyframes cambio {
+  0%, 20%   { transform: translateX(0); }
+  33%, 53%  { transform: translateX(-100%); }
+  66%, 86%  { transform: translateX(-200%); }
+  100%      { transform: translateX(0); }
+}
+
+.imagen-1{
+    width: 10%;
+}
+ul li{
+    padding: 10px;
+    margin-left: 180px;
+    margin-top: 10px;
+    margin-right: -90px;
+    list-style: none;
+    display: inline-block;
+    
+}
+li:hover{
+    background-color: orange;
+    border-radius: 80px;
+    font-size: large;
+   
+}
+
+
